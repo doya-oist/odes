@@ -1,5 +1,5 @@
 # pato_no.py
-# first-order linear ODE
+# Patrick's ODE with tanh term
 # Dec. 2018 by Kenji Doya
 
 import numpy as np
